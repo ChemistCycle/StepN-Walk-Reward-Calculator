@@ -25,4 +25,4 @@
 Ready to optimize your daily walks and maximize your earnings? Head over to the releases page to download the latest version of the application:
 
 [👉 Download StepN-Walk-Reward-Calculator from Releases](../../releases)
-                              
+                               
